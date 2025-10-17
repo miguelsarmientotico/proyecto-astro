@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: e5b0cf6d71dc875468ccf80fe6a111b7
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Raleway
+  fontNames:
+  - Raleway
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 9c29e17b4b3b3af4d802af8d814d788d, type: 3}
+  - {fileID: 12800000, guid: 7c2e012d437647642b361625d00d2585, type: 3}
+  - {fileID: 12800000, guid: 6d5a21cdc4ce3d045ad8992d0fce1f54, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
